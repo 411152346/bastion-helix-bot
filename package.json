@@ -1,0 +1,22 @@
+{
+  "name": "bastion-helix-bot",
+  "version": "1.0.0",
+  "description": "Bastion-Helix: Combined-arms Armor controller for battle.training Season 3 (s3.0.1) with precomputed clearance-buffered Dijkstra flow fields",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/controller.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "keywords": [
+    "battle-training",
+    "ai-agent",
+    "tactical-ai",
+    "flow-field",
+    "dijkstra",
+    "game-ai"
+  ]
+}
